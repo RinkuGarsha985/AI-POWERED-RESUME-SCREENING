@@ -1,0 +1,11 @@
+Cross-validated results (5 folds):
+precision 0.71
+recall    1.0
+f1        0.83
+auc       0.95
+
+Learned importance of each score:
+  tfidf          +0.26
+  semantic       +0.58
+  skill_overlap  +0.71
+  role_fit       +0.47

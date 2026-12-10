@@ -1,0 +1,39 @@
+Training on 1959 resumes, testing on 490
+model                accuracy   macro-F1
+Naive Bayes          0.541      0.456
+Linear SVM           0.696      0.648
+Logistic Regression  0.618      0.541
+
+Detailed report for Logistic Regression:
+                        precision    recall  f1-score   support
+
+            ACCOUNTANT       0.83      0.83      0.83        24
+              ADVOCATE       0.40      0.43      0.42        23
+           AGRICULTURE       1.00      0.08      0.14        13
+               APPAREL       0.60      0.16      0.25        19
+                  ARTS       0.80      0.19      0.31        21
+            AUTOMOBILE       0.00      0.00      0.00         7
+              AVIATION       0.69      0.75      0.72        24
+               BANKING       0.86      0.78      0.82        23
+                   BPO       0.00      0.00      0.00         4
+  BUSINESS-DEVELOPMENT       0.56      0.92      0.70        24
+                  CHEF       1.00      0.75      0.86        24
+          CONSTRUCTION       0.75      0.82      0.78        22
+            CONSULTANT       0.33      0.09      0.14        23
+              DESIGNER       0.79      0.71      0.75        21
+         DIGITAL-MEDIA       0.71      0.63      0.67        19
+           ENGINEERING       0.57      0.71      0.63        24
+               FINANCE       0.74      0.61      0.67        23
+               FITNESS       0.77      0.43      0.56        23
+            HEALTHCARE       0.48      0.70      0.57        23
+                    HR       0.71      0.95      0.82        21
+INFORMATION-TECHNOLOGY       0.53      0.80      0.64        20
+      PUBLIC-RELATIONS       0.53      0.77      0.63        22
+                 SALES       0.40      0.78      0.53        23
+               TEACHER       0.47      0.70      0.56        20
+
+              accuracy                           0.62       490
+             macro avg       0.61      0.57      0.54       490
+          weighted avg       0.64      0.62      0.59       490
+
+Saved models/category_model.joblib

@@ -1,0 +1,5 @@
+method          threshold  precision  recall   f1
+tfidf           0.09       0.83       1.00     0.91
+semantic        0.34       0.83       1.00     0.91
+skill_overlap   0.14       0.83       1.00     0.91
+final           0.28       0.83       1.00     0.91
